@@ -1,0 +1,29 @@
+﻿# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build / Cache
+__pycache__/
+*.pyc
+node_modules/
+dist/
+build/
+
+# Logs / Env / Secrets
+*.log
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+*.sqlite
+*.db
+*.csv
+*.json
+token*
+secret*
